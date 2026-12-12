@@ -68,8 +68,8 @@ with st.form("student_input_form"):
 
         age = st.number_input(
             "Age",
-            min_value=1,
-            max_value=100,
+            min_value=17,
+            max_value=24,
             value=20,
             step=1
         )
